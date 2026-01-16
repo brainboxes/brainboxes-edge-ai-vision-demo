@@ -1,0 +1,22 @@
+# /lib/systemd/system/bb-rock-paper-scissors.service                                          
+# Service to start bb-rock-paper-scissors
+
+[Unit]
+Description=Brainboxes Rock Paper Scissors Game
+After=networking.target
+
+[Service]
+# allow running on port 80
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+WorkingDirectory=/home/bb/rock-paper-scissors/
+ExecStart=/home/bb/rock-paper-scissors/start.sh
+
+Restart=always
+RestartSec=10
+
+Type=simple
+User=bb
+Group=bb
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,31 @@
+# Macbook Pro M1 requirements as of 2024/12/29
+# this was surprisingly difficult to figure out
+# few keys to figuring it out:
+# 1.) tensorflow-metal is a GPU enabled backend for TensorFlow on Apple Silicon
+# as of 2024/12/29 Apple have not yet made available for Python > 3.11
+# the apple website does not make this very clear: https://developer.apple.com/metal/tensorflow-plugin/
+# 2) must match tensorflow-metal to tensorflow compatibility: https://pypi.org/project/tensorflow-metal/
+# 3) realising that Google only release official tensorflow packages through pip not anaconda
+# 4) appreciating that keras verson numbers need to match tensflow version numbers
+# 5) numpy version 1.xx is required with tensorflow 2.14.0, 1.24.3 is the supported version according to https://github.com/tensorflow/tensorflow/issues/81987#issuecomment-2519256918
+# Python 3.11.9
+keras==2.14.0
+numpy==1.24.3
+tensorflow==2.14.1 # 2025/01/05 bump to the .1 version
+tensflow_hub==0.15.0
+opencv-python>=4.10.0.84 # these are just the latest versions at the time of writing
+matplotlib>=3.9.4 # putting min version here in case of breaking changes in the future
+# tensorflow-metal==1.1.0  # no this doesnt work!! well it runs, it makes everything faster, 
+# but model accuracy doesn't actually increase over multiple epochs
+
+# on BB-400 ffmpeg (for video processing) is also required and not preinstalled
+# 
+
+# can run this line in a jupiter notebook
+# %pip install numpy==1.24.3, tensorflow==2.14.1, matplotlib==3.10.0, pillow==11.0.0, opencv-python==4.10.0.84
+
+# for the web server
+Flask==3.1.0
+Flask-SocketIO==5.5.1
+python-dotenv==1.0.1
+# NOTE DO NOT INSTALL eventlet!!! it will break the server

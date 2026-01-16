@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="name" content="Rock Paper Scissors">
+    <meta name="description" content="Rock Paper Scissors Game using Gigabit PoE Vision System and AI Edge Compute">
+    <meta name="keywords" content="Rock Paper Scissors, Gigabit PoE Vision System, AI Edge Compute">
+    <meta name="author" content="Brainboxes Limited">
+    <meta name="license" content="MIT">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/png" href="/static/img/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/static/img/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/static/img/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/img/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/static/img/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="/static/css/style.css">
+    <style>
+        h1, h2, h3, h4, h5, h6, p {
+            transform: translate(0, 0);
+        }
+        .button-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            list-style-type: none;
+            padding: 0;
+        }
+        .button-list li {
+            margin: 10px;
+        }
+        .button-list button {
+            font-size: 1.5em;
+            padding: 10px;
+            width: 200px;
+        }
+        #status {
+            width: 100%;
+        }
+    </style>
+    <title>Train 🪨📜✂️</title>
+  </head>
+  <body>
+    <h1>Train Rock Paper Scissors</h1>
+    <ul id="train" class="button-list">
+        <li><button id="rock">Rock 🪨</button> </li>
+        <li><button id="paper">Paper 📜</button> </li>
+        <li><button id="scissors">Scissors ✂️</button> </li>
+        <li><button id="none">Nothing</button> </li>
+        <li><button id="swear">Swear 🚫</button> </li>
+        <li><button id="bb-400">BB-400</button> </li>
+    </ul>
+    
+    <p>Current Inference: <span id="label"> </span> <span id="confidence"> </span></p>
+    <textarea id="status" cols="40" rows="5" ></textarea>
+    <h2>Game mode</h2>
+    <ul id="game-mode" class="button-list">
+        <li><button id="random">Random</button></li>
+        <li><button id="computerWin"> 🤖 Win </button></li>
+        <li><button id="humanWin"> 🦸‍♀️ Win </button></li>
+    </ul>
+
+    <script src="/static/js/socket.io.min.js"></script>
+
+    <script>
+        const socket = io(),
+        $ = document.getElementById.bind(document),
+        $train = $('train'),
+        $status = $('status'),
+        $label = $('label'),
+        $gameMode = $('game-mode'),
+        $confidence = $('confidence');
+
+
+
+        socket.on('connect', function () {
+            socket.emit('my event', { data: 'training handset connected' });
+        });
+        socket.on('game', function (data) {
+            $label.innerText = data.userMove;
+            $confidence.innerText =  `(${data.score.toFixed(2)}%)`;
+        });
+        socket.on('message', function (data) {
+            appendStatus(data);
+        });
+
+        appendStatus = (data) => {
+            var date = new Date();
+            $status.value += date.toLocaleTimeString() + ' ' + data + '\n';
+        }
+
+        captureImage = (label) =>{
+            socket.emit('capture-image', label, function (data) {
+            });
+        }
+
+        $train.addEventListener('click', function(e) {
+            if (e.target.tagName === 'BUTTON') {
+                captureImage(e.target.id);
+            }
+        });
+
+        $gameMode.addEventListener('click', function(e) {
+            if (e.target.tagName === 'BUTTON') {
+                socket.emit('game-config', {"gameMode": e.target.id}, function (data) {});
+            }
+        });
+
+        // if the user make a shape not recognised by the system
+        // tell the system what to label the new image and save
+        document.addEventListener('keydown', function (event) {
+            keyMap = {
+                'r': 'rock',
+                'p': 'paper',
+                's': 'scissors',
+                'x': 'swear',
+                'b': 'bb-400',
+                'n': 'none'
+            };
+            if (event.key in keyMap) {
+                captureImage(keyMap[event.key]);
+            }
+        });
+
+    </script>
+  </body>
+</html>

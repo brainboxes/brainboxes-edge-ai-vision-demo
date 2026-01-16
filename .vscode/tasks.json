@@ -1,0 +1,120 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Test: Run All (Local)",
+            "type": "shell",
+            "command": "python3 -m pytest tests/ -v",
+            "group": "test",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Test: Run Quick (Local)",
+            "type": "shell",
+            "command": "python3 -m pytest tests/ -v --ignore=tests/test_latency.py",
+            "group": "test",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Test: Run Latency (Local)",
+            "type": "shell",
+            "command": "python3 -m pytest tests/test_latency.py -v -s",
+            "group": "test",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "BB-400: Deploy",
+            "type": "shell",
+            "command": "make deploy",
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "BB-400: Deploy & Test All",
+            "type": "shell",
+            "command": "make test-bb400",
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "BB-400: Deploy & Test Quick",
+            "type": "shell",
+            "command": "make test-bb400-quick",
+            "group": "test",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "BB-400: Deploy & Test Latency",
+            "type": "shell",
+            "command": "make test-bb400-latency",
+            "group": "test",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "BB-400: Benchmark Comparison",
+            "type": "shell",
+            "command": "make benchmark",
+            "group": "test",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "BB-400: SSH",
+            "type": "shell",
+            "command": "ssh bb@192.168.3.2",
+            "group": "none",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new",
+                "focus": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "BB-400: Watch & Auto-Deploy",
+            "type": "shell",
+            "command": "make watch",
+            "group": "build",
+            "isBackground": true,
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

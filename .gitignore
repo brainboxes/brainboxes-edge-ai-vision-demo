@@ -1,0 +1,13 @@
+training/training_data/*/*
+
+# Environment files (keep .env.example and .env.* templates)
+.env
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# Jupyter Notebook
+.ipynb_checkpoints

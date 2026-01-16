@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g clip-path="url(#SvgjsClipPath1412)"><rect width="1000" height="1000" fill="#000000"></rect><g transform="matrix(0.25,0,0,0.25,0,0)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="4000" height="4000"><svg id="Logo_Suite" data-name="Logo Suite" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4000 4000">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #1e2526;
+      }
+
+      .cls-2 {
+        fill: #ffeb00;
+      }
+    </style>
+  <clipPath id="SvgjsClipPath1412"><rect width="1000" height="1000" x="0" y="0" rx="0" ry="0"></rect></clipPath></defs>
+  <rect class="cls-1" width="4000" height="4000"></rect>
+  <g>
+    <path class="cls-2" d="M1990.59,2671.69v761.38h781.88c307.52,0,462.92-155.96,462.92-400.8,0-309.08-271.14-370.28-511.67-370.28h-733.14v-666.46h-674c-278.96,0-449.92,85.77-449.92,355.09,0,204.83,122.81,321.08,446.93,321.08h676.99Z"></path>
+    <path class="cls-2" d="M1990.59,1338.01v666.46h684.35c283.25,0,456.83-85.77,456.83-355.09,0-204.83-124.7-321.08-453.8-321.08h-687.39v-761.38h-770.06c-302.87,0-455.92,155.96-455.92,400.8,0,309.08,267.04,370.28,503.93,370.28h722.05Z"></path>
+  </g>
+</svg></svg></g></g></svg>

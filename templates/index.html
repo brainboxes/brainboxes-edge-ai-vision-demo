@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="name" content="Rock Paper Scissors">
+    <meta name="description" content="Rock Paper Scissors Game using Gigabit PoE Vision System and AI Edge Compute">
+    <meta name="keywords" content="Rock Paper Scissors, Gigabit PoE Vision System, AI Edge Compute">
+    <meta name="author" content="Brainboxes Limited">
+    <meta name="license" content="MIT">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/png" href="/static/img/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/static/img/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/static/img/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/img/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/static/img/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="/static/css/style.css">
+    <title>🪨📜✂️</title>
+  </head>
+  <body>
+    <div id="game">
+      <img id="video-feed" src="" height="200px" alt="Rock Paper Scissors Video Feed" style="display: none;">
+      <div id="video-wrapper">
+        <div id="video-overlay" class="blink"></div>
+        <h3 id="user-move">User Move:<br/><span id="user-move-name">None</span> <span id="score"></span> <img id="user-move-image" src=""></h3>
+        <video height="100%" id="videoElem" poster="/static/img/loading.gif" autoplay muted></video>
+        <canvas id="gesture-canvas"></canvas>
+      </div>
+      <h1 id="title">Play Rock Paper Scissors 🪨📜✂️</h1>
+      <h2 id="subtitle">Gigabit PoE Vision System + AI Edge Compute</h2>
+      <img id="logo-br" src="/static/img/bb-logo.svg" height="100%" alt="Brainboxes Logo">
+      <img id="logo-tl" src="/static/img/bb-logo.svg" height="100%" alt="Brainboxes Logo">
+      <h1 id="result" class="blink">Waiting for user ...</h1>
+      <h1 id="vs">VS</h1>
+      <div id="computer-move-wrapper">
+        <img id="computer-move-image" src="">
+        <h3 id="computer-move">Computer Move: <span id="computer-move-name">None</span></h3>
+      </div>
+      <h4 id="notice">We do not record this video</h4>
+    </div>
+    <script>
+      const SignalServer = "{{ signal_server }}";
+      const ROI = {
+        left: "{{ leftPercent }}%",
+        top: "{{ topPercent }}%",
+        width: "{{ widthPercent }}%",
+        height: "{{ heightPercent }}%"
+      };
+    </script>
+    <script src="/static/js/socket.io.min.js"></script>
+    <script src="/static/js/rock-paper-scissors.js"></script>
+    <script src="/static/js/mediapipe-gesture.js" id="rendered-js" type="module"></script>
+    <script>
+      // Register Service Worker for PWA support
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/static/js/sw.js')
+            .then((registration) => {
+              console.log('Service Worker registered with scope:', registration.scope);
+            })
+            .catch((error) => {
+              console.log('Service Worker registration failed:', error);
+            });
+        });
+      }
+    </script>
+
+  </body>
+</html>

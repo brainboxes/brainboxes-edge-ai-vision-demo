@@ -1,0 +1,166 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #FFEB00;
+  font-size: 1.4em;
+  background-color: #162125; 
+  text-align: center;
+  height: 100vh;
+}
+#game {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+#game > * {
+  position: absolute;
+  z-index: 2;
+}
+#video-wrapper {
+  bottom: 0%;
+  left: 0%;
+  width: 70%;
+  height: 70%;
+  z-index: -1;
+  margin: 1%;
+}
+#video-overlay {
+  /* video is 640 width by 360 */
+  /* 50% height = 28.1% width */
+  /* 8.44% top, 14.5% right 
+  top: 8.33%; 
+  right: 14.5%;
+  width: 28.1%;
+  height: 50%;
+  */
+  border: 2px solid #FFEB00;
+  position: absolute;
+}
+#gesture-canvas {
+  position: absolute; 
+  left: 0; 
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+#user-move {
+  position: absolute;
+  text-align: center;
+  transform: translate(0, 0);
+  top: 59.5%;
+  left: 57.25%;
+  right: 14.5%;
+}
+#videoElem {
+  max-width: 100%;
+  min-width: 100%;
+  object-fit: fill;
+}
+h1, h2, h3, h4, h5, h6,p {
+  color: #FFEB00;
+  transform: translate(-50%, 0);
+  background-color: #162125;
+  margin:0;
+  padding: 1%;
+}
+#title {
+  top: 0;
+  left: 50%;
+  width: 80%;
+  background: none;
+}
+#vs {
+  top:50%;
+  left:69%;
+  margin:0;
+  background: #FFEB00;
+  color: #162125;
+}
+#subtitle {
+  top: 10%;
+  left: 50%;
+  width: 80%;
+  background: none;
+}
+#logo-br {
+  top: 1%;
+  right: 1%;
+  height: 25%;
+}
+#logo-tl {
+  top: 1%;
+  left: 1%;
+  height: 25%;
+}
+
+#computer-move-wrapper {
+  right: 5%;
+  top: 33%;
+  width: 20%;
+  height: 50%;
+  display: block;
+  z-index: 1;
+}
+#computer-move {
+  transform: translate(0,0);
+  bottom: 0;
+  left: 0%;
+  margin: 2%;
+  position: absolute;
+  width: 97%;
+}
+#computer-move-image {
+  height: 100%;
+  width:100%;
+  display: inline-block;
+}
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+#result {
+  top: 85%;
+  left: 66%;
+  color: #162125;
+  background: #FFEB00;
+}
+.blink {
+  animation: blink 1s infinite;
+}
+#notice {
+  bottom: 0;
+  left: 1%;
+  transform: translate(0, 0);
+  margin:0;
+  background: none;
+}
+
+#user-move-image {
+  width: 5%;
+  display: inline-block;
+  z-index: 1;
+}  
+@keyframes borderBlink {    
+    from, to {    
+        border-color: transparent    
+    }    
+    50% {    
+        border-color: #FFEB00    
+    }    
+} 
+.winner, #video-overlay.winner {
+  border: 5px solid #FFEB00;
+  animation: borderBlink 0.5s step-end infinite;  
+}
+#video-feed {
+  z-index: 5; 
+  top:0px; 
+  right:0px;
+}

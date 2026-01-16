@@ -1,0 +1,53 @@
+{
+  "name": "Brainboxes Rock Paper Scissors",
+  "short_name": "BB RPS",
+  "description": "Rock Paper Scissors Game using Gigabit PoE Vision System and AI Edge Compute",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/static/img/favicon/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/img/favicon/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/img/favicon/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/static/img/favicon/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/static/img/screenshots/screenshot-mobile.png",
+      "sizes": "960x540",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Rock Paper Scissors game on mobile"
+    },
+    {
+      "src": "/static/img/screenshots/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Rock Paper Scissors game on desktop"
+    }
+  ],
+  "theme_color": "#ffffff",
+  "background_color": "#162125",
+  "display": "standalone",
+  "orientation": "landscape-primary"
+}

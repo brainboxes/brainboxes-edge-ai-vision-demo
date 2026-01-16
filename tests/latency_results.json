@@ -1,0 +1,853 @@
+{
+  "runs": [
+    {
+      "timestamp": "2026-01-14T11:00:07.807889",
+      "system_info": {
+        "platform": "Darwin",
+        "platform_release": "25.1.0",
+        "machine": "arm64",
+        "processor": "arm",
+        "python_version": "3.11.9",
+        "is_embedded_arm": false
+      },
+      "measurements": {
+        "TestInferenceLatency:resize_no_op_224": {
+          "test": "TestInferenceLatency",
+          "metric": "resize_no_op_224",
+          "mean_ms": 0.022,
+          "std_ms": 0.005,
+          "min_ms": 0.018,
+          "max_ms": 0.036,
+          "p95_ms": 0.032,
+          "p99_ms": 0.035
+        },
+        "TestInferenceLatency:resize_540_to_224": {
+          "test": "TestInferenceLatency",
+          "metric": "resize_540_to_224",
+          "mean_ms": 0.373,
+          "std_ms": 0.059,
+          "min_ms": 0.274,
+          "max_ms": 0.458,
+          "p95_ms": 0.455,
+          "p99_ms": 0.458
+        },
+        "TestInferenceLatency:resize_1080_to_224": {
+          "test": "TestInferenceLatency",
+          "metric": "resize_1080_to_224",
+          "mean_ms": 0.738,
+          "std_ms": 0.077,
+          "min_ms": 0.607,
+          "max_ms": 0.902,
+          "p95_ms": 0.846,
+          "p99_ms": 0.891
+        },
+        "TestInferenceLatency:normalize_224": {
+          "test": "TestInferenceLatency",
+          "metric": "normalize_224",
+          "mean_ms": 0.239,
+          "std_ms": 0.046,
+          "min_ms": 0.179,
+          "max_ms": 0.358,
+          "p95_ms": 0.316,
+          "p99_ms": 0.349
+        },
+        "TestInferenceLatency:full_predict_224": {
+          "test": "TestInferenceLatency",
+          "metric": "full_predict_224",
+          "mean_ms": 1.513,
+          "std_ms": 0.079,
+          "min_ms": 1.35,
+          "max_ms": 1.728,
+          "p95_ms": 1.608,
+          "p99_ms": 1.704
+        },
+        "TestInferenceLatency:full_predict_540_to_224": {
+          "test": "TestInferenceLatency",
+          "metric": "full_predict_540_to_224",
+          "mean_ms": 1.872,
+          "std_ms": 0.08,
+          "min_ms": 1.719,
+          "max_ms": 1.973,
+          "p95_ms": 1.964,
+          "p99_ms": 1.971
+        },
+        "TestInferenceLatency:postprocess_softmax": {
+          "test": "TestInferenceLatency",
+          "metric": "postprocess_softmax",
+          "mean_ms": 0.028,
+          "std_ms": 0.002,
+          "min_ms": 0.027,
+          "max_ms": 0.035,
+          "p95_ms": 0.031,
+          "p99_ms": 0.032
+        },
+        "TestInferenceLatency:pipeline_resize_540": {
+          "test": "TestInferenceLatency",
+          "metric": "pipeline_resize_540",
+          "mean_ms": 0.385,
+          "std_ms": 0.061,
+          "min_ms": 0.265,
+          "max_ms": 0.466,
+          "p95_ms": 0.464,
+          "p99_ms": 0.466
+        },
+        "TestInferenceLatency:pipeline_normalize": {
+          "test": "TestInferenceLatency",
+          "metric": "pipeline_normalize",
+          "mean_ms": 0.201,
+          "std_ms": 0.026,
+          "min_ms": 0.168,
+          "max_ms": 0.255,
+          "p95_ms": 0.242,
+          "p99_ms": 0.252
+        },
+        "TestInferenceLatency:pipeline_infer_model_only": {
+          "test": "TestInferenceLatency",
+          "metric": "pipeline_infer_model_only",
+          "mean_ms": 1.115,
+          "std_ms": 0.053,
+          "min_ms": 1.053,
+          "max_ms": 1.284,
+          "p95_ms": 1.2,
+          "p99_ms": 1.267
+        },
+        "TestInferenceLatency:pipeline_postprocess": {
+          "test": "TestInferenceLatency",
+          "metric": "pipeline_postprocess",
+          "mean_ms": 0.028,
+          "std_ms": 0.002,
+          "min_ms": 0.026,
+          "max_ms": 0.046,
+          "p95_ms": 0.031,
+          "p99_ms": 0.034
+        },
+        "TestOpenCVLatency:color_convert_bgr_rgb_540": {
+          "test": "TestOpenCVLatency",
+          "metric": "color_convert_bgr_rgb_540",
+          "mean_ms": 0.04,
+          "std_ms": 0.023,
+          "min_ms": 0.022,
+          "max_ms": 0.101,
+          "p95_ms": 0.081,
+          "p99_ms": 0.097
+        },
+        "TestOpenCVLatency:flip_hd_frame": {
+          "test": "TestOpenCVLatency",
+          "metric": "flip_hd_frame",
+          "mean_ms": 1.401,
+          "std_ms": 0.215,
+          "min_ms": 1.141,
+          "max_ms": 1.818,
+          "p95_ms": 1.782,
+          "p99_ms": 1.81
+        },
+        "TestOpenCVLatency:jpeg_encode_hd_q60": {
+          "test": "TestOpenCVLatency",
+          "metric": "jpeg_encode_hd_q60",
+          "mean_ms": 7.515,
+          "std_ms": 0.214,
+          "min_ms": 7.028,
+          "max_ms": 7.731,
+          "p95_ms": 7.726,
+          "p99_ms": 7.73
+        },
+        "TestOpenCVLatency:jpeg_encode_hd_q80": {
+          "test": "TestOpenCVLatency",
+          "metric": "jpeg_encode_hd_q80",
+          "mean_ms": 9.032,
+          "std_ms": 0.246,
+          "min_ms": 8.627,
+          "max_ms": 9.486,
+          "p95_ms": 9.407,
+          "p99_ms": 9.47
+        },
+        "TestOpenCVLatency:jpeg_encode_hd_q95": {
+          "test": "TestOpenCVLatency",
+          "metric": "jpeg_encode_hd_q95",
+          "mean_ms": 11.356,
+          "std_ms": 0.226,
+          "min_ms": 11.028,
+          "max_ms": 11.793,
+          "p95_ms": 11.695,
+          "p99_ms": 11.774
+        },
+        "TestOpenCVLatency:rectangle_draw_hd": {
+          "test": "TestOpenCVLatency",
+          "metric": "rectangle_draw_hd",
+          "mean_ms": 0.626,
+          "std_ms": 0.132,
+          "min_ms": 0.466,
+          "max_ms": 0.819,
+          "p95_ms": 0.817,
+          "p99_ms": 0.818
+        },
+        "TestEndToEndLatency:full_pipeline_roi_to_result": {
+          "test": "TestEndToEndLatency",
+          "metric": "full_pipeline_roi_to_result",
+          "mean_ms": 2.039,
+          "std_ms": 0.21,
+          "min_ms": 1.751,
+          "max_ms": 2.441,
+          "p95_ms": 2.389,
+          "p99_ms": 2.43
+        },
+        "TestEndToEndLatency:timing_resize": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_resize",
+          "mean_ms": 0.676,
+          "std_ms": 0,
+          "min_ms": 0.676,
+          "max_ms": 0.676,
+          "p95_ms": 0.676,
+          "p99_ms": 0.676
+        },
+        "TestEndToEndLatency:timing_normalize": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_normalize",
+          "mean_ms": 0.294,
+          "std_ms": 0,
+          "min_ms": 0.294,
+          "max_ms": 0.294,
+          "p95_ms": 0.294,
+          "p99_ms": 0.294
+        },
+        "TestEndToEndLatency:timing_inference": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_inference",
+          "mean_ms": 1.149,
+          "std_ms": 0,
+          "min_ms": 1.149,
+          "max_ms": 1.149,
+          "p95_ms": 1.149,
+          "p99_ms": 1.149
+        },
+        "TestEndToEndLatency:timing_postprocess": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_postprocess",
+          "mean_ms": 0.091,
+          "std_ms": 0,
+          "min_ms": 0.091,
+          "max_ms": 0.091,
+          "p95_ms": 0.091,
+          "p99_ms": 0.091
+        },
+        "TestEndToEndLatency:timing_total": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_total",
+          "mean_ms": 2.21,
+          "std_ms": 0,
+          "min_ms": 2.21,
+          "max_ms": 2.21,
+          "p95_ms": 2.21,
+          "p99_ms": 2.21
+        },
+        "TestLatencyRegression:resize_540": {
+          "test": "TestLatencyRegression",
+          "metric": "resize_540",
+          "mean_ms": 0.328,
+          "std_ms": 0.062,
+          "min_ms": 0.258,
+          "max_ms": 0.464,
+          "p95_ms": 0.447,
+          "p99_ms": 0.46
+        },
+        "TestLatencyRegression:normalize_224": {
+          "test": "TestLatencyRegression",
+          "metric": "normalize_224",
+          "mean_ms": 0.208,
+          "std_ms": 0.071,
+          "min_ms": 0.158,
+          "max_ms": 0.464,
+          "p95_ms": 0.297,
+          "p99_ms": 0.431
+        },
+        "TestLatencyRegression:inference_224": {
+          "test": "TestLatencyRegression",
+          "metric": "inference_224",
+          "mean_ms": 1.52,
+          "std_ms": 0.15,
+          "min_ms": 1.322,
+          "max_ms": 1.772,
+          "p95_ms": 1.742,
+          "p99_ms": 1.766
+        },
+        "TestLatencyRegression:jpeg_encode_hd_q80": {
+          "test": "TestLatencyRegression",
+          "metric": "jpeg_encode_hd_q80",
+          "mean_ms": 9.024,
+          "std_ms": 0.188,
+          "min_ms": 8.717,
+          "max_ms": 9.431,
+          "p95_ms": 9.333,
+          "p99_ms": 9.411
+        }
+      }
+    },
+    {
+      "timestamp": "2026-01-14T11:01:53.644129",
+      "system_info": {
+        "platform": "Darwin",
+        "platform_release": "25.1.0",
+        "machine": "arm64",
+        "processor": "arm",
+        "python_version": "3.11.9",
+        "is_embedded_arm": false
+      },
+      "measurements": {
+        "TestInferenceLatency:resize_no_op_224": {
+          "test": "TestInferenceLatency",
+          "metric": "resize_no_op_224",
+          "mean_ms": 0.021,
+          "std_ms": 0.006,
+          "min_ms": 0.016,
+          "max_ms": 0.036,
+          "p95_ms": 0.031,
+          "p99_ms": 0.035
+        },
+        "TestInferenceLatency:resize_540_to_224": {
+          "test": "TestInferenceLatency",
+          "metric": "resize_540_to_224",
+          "mean_ms": 0.364,
+          "std_ms": 0.081,
+          "min_ms": 0.244,
+          "max_ms": 0.483,
+          "p95_ms": 0.477,
+          "p99_ms": 0.482
+        },
+        "TestInferenceLatency:resize_1080_to_224": {
+          "test": "TestInferenceLatency",
+          "metric": "resize_1080_to_224",
+          "mean_ms": 0.721,
+          "std_ms": 0.092,
+          "min_ms": 0.59,
+          "max_ms": 0.867,
+          "p95_ms": 0.844,
+          "p99_ms": 0.862
+        },
+        "TestInferenceLatency:normalize_224": {
+          "test": "TestInferenceLatency",
+          "metric": "normalize_224",
+          "mean_ms": 0.23,
+          "std_ms": 0.033,
+          "min_ms": 0.18,
+          "max_ms": 0.285,
+          "p95_ms": 0.275,
+          "p99_ms": 0.283
+        },
+        "TestInferenceLatency:full_predict_224": {
+          "test": "TestInferenceLatency",
+          "metric": "full_predict_224",
+          "mean_ms": 1.512,
+          "std_ms": 0.129,
+          "min_ms": 1.363,
+          "max_ms": 1.832,
+          "p95_ms": 1.739,
+          "p99_ms": 1.814
+        },
+        "TestInferenceLatency:full_predict_540_to_224": {
+          "test": "TestInferenceLatency",
+          "metric": "full_predict_540_to_224",
+          "mean_ms": 1.878,
+          "std_ms": 0.107,
+          "min_ms": 1.738,
+          "max_ms": 2.148,
+          "p95_ms": 2.014,
+          "p99_ms": 2.121
+        },
+        "TestInferenceLatency:postprocess_softmax": {
+          "test": "TestInferenceLatency",
+          "metric": "postprocess_softmax",
+          "mean_ms": 0.027,
+          "std_ms": 0.001,
+          "min_ms": 0.026,
+          "max_ms": 0.031,
+          "p95_ms": 0.028,
+          "p99_ms": 0.03
+        },
+        "TestInferenceLatency:pipeline_resize_540": {
+          "test": "TestInferenceLatency",
+          "metric": "pipeline_resize_540",
+          "mean_ms": 0.343,
+          "std_ms": 0.105,
+          "min_ms": 0.245,
+          "max_ms": 0.583,
+          "p95_ms": 0.532,
+          "p99_ms": 0.573
+        },
+        "TestInferenceLatency:pipeline_normalize": {
+          "test": "TestInferenceLatency",
+          "metric": "pipeline_normalize",
+          "mean_ms": 0.21,
+          "std_ms": 0.025,
+          "min_ms": 0.176,
+          "max_ms": 0.266,
+          "p95_ms": 0.251,
+          "p99_ms": 0.263
+        },
+        "TestInferenceLatency:pipeline_infer_model_only": {
+          "test": "TestInferenceLatency",
+          "metric": "pipeline_infer_model_only",
+          "mean_ms": 1.134,
+          "std_ms": 0.053,
+          "min_ms": 1.061,
+          "max_ms": 1.256,
+          "p95_ms": 1.239,
+          "p99_ms": 1.253
+        },
+        "TestInferenceLatency:pipeline_postprocess": {
+          "test": "TestInferenceLatency",
+          "metric": "pipeline_postprocess",
+          "mean_ms": 0.029,
+          "std_ms": 0.013,
+          "min_ms": 0.026,
+          "max_ms": 0.147,
+          "p95_ms": 0.034,
+          "p99_ms": 0.083
+        },
+        "TestOpenCVLatency:color_convert_bgr_rgb_540": {
+          "test": "TestOpenCVLatency",
+          "metric": "color_convert_bgr_rgb_540",
+          "mean_ms": 0.046,
+          "std_ms": 0.019,
+          "min_ms": 0.024,
+          "max_ms": 0.091,
+          "p95_ms": 0.08,
+          "p99_ms": 0.089
+        },
+        "TestOpenCVLatency:flip_hd_frame": {
+          "test": "TestOpenCVLatency",
+          "metric": "flip_hd_frame",
+          "mean_ms": 1.402,
+          "std_ms": 0.222,
+          "min_ms": 1.179,
+          "max_ms": 1.912,
+          "p95_ms": 1.772,
+          "p99_ms": 1.884
+        },
+        "TestOpenCVLatency:jpeg_encode_hd_q60": {
+          "test": "TestOpenCVLatency",
+          "metric": "jpeg_encode_hd_q60",
+          "mean_ms": 7.503,
+          "std_ms": 0.232,
+          "min_ms": 7.189,
+          "max_ms": 7.913,
+          "p95_ms": 7.877,
+          "p99_ms": 7.906
+        },
+        "TestOpenCVLatency:jpeg_encode_hd_q80": {
+          "test": "TestOpenCVLatency",
+          "metric": "jpeg_encode_hd_q80",
+          "mean_ms": 8.913,
+          "std_ms": 0.101,
+          "min_ms": 8.84,
+          "max_ms": 9.155,
+          "p95_ms": 9.11,
+          "p99_ms": 9.146
+        },
+        "TestOpenCVLatency:jpeg_encode_hd_q95": {
+          "test": "TestOpenCVLatency",
+          "metric": "jpeg_encode_hd_q95",
+          "mean_ms": 11.424,
+          "std_ms": 0.315,
+          "min_ms": 10.822,
+          "max_ms": 11.853,
+          "p95_ms": 11.783,
+          "p99_ms": 11.839
+        },
+        "TestOpenCVLatency:rectangle_draw_hd": {
+          "test": "TestOpenCVLatency",
+          "metric": "rectangle_draw_hd",
+          "mean_ms": 0.622,
+          "std_ms": 0.073,
+          "min_ms": 0.538,
+          "max_ms": 0.795,
+          "p95_ms": 0.754,
+          "p99_ms": 0.787
+        },
+        "TestEndToEndLatency:full_pipeline_roi_to_result": {
+          "test": "TestEndToEndLatency",
+          "metric": "full_pipeline_roi_to_result",
+          "mean_ms": 2.147,
+          "std_ms": 0.279,
+          "min_ms": 1.802,
+          "max_ms": 3.026,
+          "p95_ms": 2.467,
+          "p99_ms": 2.914
+        },
+        "TestEndToEndLatency:timing_resize": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_resize",
+          "mean_ms": 0.652,
+          "std_ms": 0,
+          "min_ms": 0.652,
+          "max_ms": 0.652,
+          "p95_ms": 0.652,
+          "p99_ms": 0.652
+        },
+        "TestEndToEndLatency:timing_normalize": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_normalize",
+          "mean_ms": 0.534,
+          "std_ms": 0,
+          "min_ms": 0.534,
+          "max_ms": 0.534,
+          "p95_ms": 0.534,
+          "p99_ms": 0.534
+        },
+        "TestEndToEndLatency:timing_inference": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_inference",
+          "mean_ms": 1.127,
+          "std_ms": 0,
+          "min_ms": 1.127,
+          "max_ms": 1.127,
+          "p95_ms": 1.127,
+          "p99_ms": 1.127
+        },
+        "TestEndToEndLatency:timing_postprocess": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_postprocess",
+          "mean_ms": 0.085,
+          "std_ms": 0,
+          "min_ms": 0.085,
+          "max_ms": 0.085,
+          "p95_ms": 0.085,
+          "p99_ms": 0.085
+        },
+        "TestEndToEndLatency:timing_total": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_total",
+          "mean_ms": 2.398,
+          "std_ms": 0,
+          "min_ms": 2.398,
+          "max_ms": 2.398,
+          "p95_ms": 2.398,
+          "p99_ms": 2.398
+        },
+        "TestLatencyRegression:resize_540": {
+          "test": "TestLatencyRegression",
+          "metric": "resize_540",
+          "mean_ms": 0.294,
+          "std_ms": 0.084,
+          "min_ms": 0.219,
+          "max_ms": 0.516,
+          "p95_ms": 0.487,
+          "p99_ms": 0.51
+        },
+        "TestLatencyRegression:normalize_224": {
+          "test": "TestLatencyRegression",
+          "metric": "normalize_224",
+          "mean_ms": 0.196,
+          "std_ms": 0.021,
+          "min_ms": 0.162,
+          "max_ms": 0.239,
+          "p95_ms": 0.231,
+          "p99_ms": 0.238
+        },
+        "TestLatencyRegression:inference_224": {
+          "test": "TestLatencyRegression",
+          "metric": "inference_224",
+          "mean_ms": 1.57,
+          "std_ms": 0.139,
+          "min_ms": 1.391,
+          "max_ms": 1.854,
+          "p95_ms": 1.817,
+          "p99_ms": 1.846
+        },
+        "TestLatencyRegression:jpeg_encode_hd_q80": {
+          "test": "TestLatencyRegression",
+          "metric": "jpeg_encode_hd_q80",
+          "mean_ms": 8.904,
+          "std_ms": 0.304,
+          "min_ms": 8.437,
+          "max_ms": 9.519,
+          "p95_ms": 9.465,
+          "p99_ms": 9.508
+        }
+      }
+    },
+    {
+      "timestamp": "2026-01-14T11:57:21.147566",
+      "system_info": {
+        "platform": "Darwin",
+        "platform_release": "25.1.0",
+        "machine": "arm64",
+        "processor": "arm",
+        "python_version": "3.11.9",
+        "is_embedded_arm": false
+      },
+      "measurements": {
+        "TestInferenceLatency:resize_no_op_224": {
+          "test": "TestInferenceLatency",
+          "metric": "resize_no_op_224",
+          "mean_ms": 0.0,
+          "std_ms": 0.0,
+          "min_ms": 0.0,
+          "max_ms": 0.001,
+          "p95_ms": 0.001,
+          "p99_ms": 0.001
+        },
+        "TestInferenceLatency:resize_540_to_224": {
+          "test": "TestInferenceLatency",
+          "metric": "resize_540_to_224",
+          "mean_ms": 0.053,
+          "std_ms": 0.005,
+          "min_ms": 0.05,
+          "max_ms": 0.067,
+          "p95_ms": 0.061,
+          "p99_ms": 0.066
+        },
+        "TestInferenceLatency:resize_1080_to_224": {
+          "test": "TestInferenceLatency",
+          "metric": "resize_1080_to_224",
+          "mean_ms": 0.053,
+          "std_ms": 0.001,
+          "min_ms": 0.052,
+          "max_ms": 0.057,
+          "p95_ms": 0.055,
+          "p99_ms": 0.056
+        },
+        "TestInferenceLatency:normalize_224": {
+          "test": "TestInferenceLatency",
+          "metric": "normalize_224",
+          "mean_ms": 0.026,
+          "std_ms": 0.0,
+          "min_ms": 0.026,
+          "max_ms": 0.027,
+          "p95_ms": 0.027,
+          "p99_ms": 0.027
+        },
+        "TestInferenceLatency:full_predict_224": {
+          "test": "TestInferenceLatency",
+          "metric": "full_predict_224",
+          "mean_ms": 1.033,
+          "std_ms": 0.113,
+          "min_ms": 0.893,
+          "max_ms": 1.277,
+          "p95_ms": 1.236,
+          "p99_ms": 1.269
+        },
+        "TestInferenceLatency:full_predict_540_to_224": {
+          "test": "TestInferenceLatency",
+          "metric": "full_predict_540_to_224",
+          "mean_ms": 1.081,
+          "std_ms": 0.125,
+          "min_ms": 0.927,
+          "max_ms": 1.287,
+          "p95_ms": 1.279,
+          "p99_ms": 1.286
+        },
+        "TestInferenceLatency:postprocess_softmax": {
+          "test": "TestInferenceLatency",
+          "metric": "postprocess_softmax",
+          "mean_ms": 0.028,
+          "std_ms": 0.002,
+          "min_ms": 0.027,
+          "max_ms": 0.045,
+          "p95_ms": 0.031,
+          "p99_ms": 0.038
+        },
+        "TestInferenceLatency:pipeline_resize_540": {
+          "test": "TestInferenceLatency",
+          "metric": "pipeline_resize_540",
+          "mean_ms": 0.05,
+          "std_ms": 0.0,
+          "min_ms": 0.05,
+          "max_ms": 0.05,
+          "p95_ms": 0.05,
+          "p99_ms": 0.05
+        },
+        "TestInferenceLatency:pipeline_normalize": {
+          "test": "TestInferenceLatency",
+          "metric": "pipeline_normalize",
+          "mean_ms": 0.031,
+          "std_ms": 0.007,
+          "min_ms": 0.026,
+          "max_ms": 0.052,
+          "p95_ms": 0.044,
+          "p99_ms": 0.05
+        },
+        "TestInferenceLatency:pipeline_infer_model_only": {
+          "test": "TestInferenceLatency",
+          "metric": "pipeline_infer_model_only",
+          "mean_ms": 0.936,
+          "std_ms": 0.134,
+          "min_ms": 0.752,
+          "max_ms": 1.186,
+          "p95_ms": 1.178,
+          "p99_ms": 1.184
+        },
+        "TestInferenceLatency:pipeline_postprocess": {
+          "test": "TestInferenceLatency",
+          "metric": "pipeline_postprocess",
+          "mean_ms": 0.03,
+          "std_ms": 0.011,
+          "min_ms": 0.026,
+          "max_ms": 0.129,
+          "p95_ms": 0.034,
+          "p99_ms": 0.064
+        },
+        "TestOpenCVLatency:color_convert_bgr_rgb_540": {
+          "test": "TestOpenCVLatency",
+          "metric": "color_convert_bgr_rgb_540",
+          "mean_ms": 0.03,
+          "std_ms": 0.01,
+          "min_ms": 0.016,
+          "max_ms": 0.054,
+          "p95_ms": 0.045,
+          "p99_ms": 0.052
+        },
+        "TestOpenCVLatency:flip_hd_frame": {
+          "test": "TestOpenCVLatency",
+          "metric": "flip_hd_frame",
+          "mean_ms": 1.327,
+          "std_ms": 0.064,
+          "min_ms": 1.217,
+          "max_ms": 1.464,
+          "p95_ms": 1.433,
+          "p99_ms": 1.458
+        },
+        "TestOpenCVLatency:jpeg_encode_hd_q60": {
+          "test": "TestOpenCVLatency",
+          "metric": "jpeg_encode_hd_q60",
+          "mean_ms": 7.199,
+          "std_ms": 0.124,
+          "min_ms": 7.008,
+          "max_ms": 7.427,
+          "p95_ms": 7.411,
+          "p99_ms": 7.424
+        },
+        "TestOpenCVLatency:jpeg_encode_hd_q80": {
+          "test": "TestOpenCVLatency",
+          "metric": "jpeg_encode_hd_q80",
+          "mean_ms": 8.615,
+          "std_ms": 0.07,
+          "min_ms": 8.487,
+          "max_ms": 8.741,
+          "p95_ms": 8.724,
+          "p99_ms": 8.738
+        },
+        "TestOpenCVLatency:jpeg_encode_hd_q95": {
+          "test": "TestOpenCVLatency",
+          "metric": "jpeg_encode_hd_q95",
+          "mean_ms": 10.783,
+          "std_ms": 0.044,
+          "min_ms": 10.718,
+          "max_ms": 10.87,
+          "p95_ms": 10.848,
+          "p99_ms": 10.865
+        },
+        "TestOpenCVLatency:rectangle_draw_hd": {
+          "test": "TestOpenCVLatency",
+          "metric": "rectangle_draw_hd",
+          "mean_ms": 0.52,
+          "std_ms": 0.035,
+          "min_ms": 0.468,
+          "max_ms": 0.569,
+          "p95_ms": 0.569,
+          "p99_ms": 0.569
+        },
+        "TestEndToEndLatency:full_pipeline_roi_to_result": {
+          "test": "TestEndToEndLatency",
+          "metric": "full_pipeline_roi_to_result",
+          "mean_ms": 1.191,
+          "std_ms": 0.125,
+          "min_ms": 0.979,
+          "max_ms": 1.495,
+          "p95_ms": 1.4,
+          "p99_ms": 1.476
+        },
+        "TestEndToEndLatency:timing_resize": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_resize",
+          "mean_ms": 0.06,
+          "std_ms": 0,
+          "min_ms": 0.06,
+          "max_ms": 0.06,
+          "p95_ms": 0.06,
+          "p99_ms": 0.06
+        },
+        "TestEndToEndLatency:timing_normalize": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_normalize",
+          "mean_ms": 0.112,
+          "std_ms": 0,
+          "min_ms": 0.112,
+          "max_ms": 0.112,
+          "p95_ms": 0.112,
+          "p99_ms": 0.112
+        },
+        "TestEndToEndLatency:timing_inference": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_inference",
+          "mean_ms": 0.957,
+          "std_ms": 0,
+          "min_ms": 0.957,
+          "max_ms": 0.957,
+          "p95_ms": 0.957,
+          "p99_ms": 0.957
+        },
+        "TestEndToEndLatency:timing_postprocess": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_postprocess",
+          "mean_ms": 0.109,
+          "std_ms": 0,
+          "min_ms": 0.109,
+          "max_ms": 0.109,
+          "p95_ms": 0.109,
+          "p99_ms": 0.109
+        },
+        "TestEndToEndLatency:timing_total": {
+          "test": "TestEndToEndLatency",
+          "metric": "timing_total",
+          "mean_ms": 1.237,
+          "std_ms": 0,
+          "min_ms": 1.237,
+          "max_ms": 1.237,
+          "p95_ms": 1.237,
+          "p99_ms": 1.237
+        },
+        "TestLatencyRegression:resize_540": {
+          "test": "TestLatencyRegression",
+          "metric": "resize_540",
+          "mean_ms": 0.051,
+          "std_ms": 0.001,
+          "min_ms": 0.05,
+          "max_ms": 0.053,
+          "p95_ms": 0.052,
+          "p99_ms": 0.053
+        },
+        "TestLatencyRegression:normalize_224": {
+          "test": "TestLatencyRegression",
+          "metric": "normalize_224",
+          "mean_ms": 0.027,
+          "std_ms": 0.001,
+          "min_ms": 0.026,
+          "max_ms": 0.028,
+          "p95_ms": 0.028,
+          "p99_ms": 0.028
+        },
+        "TestLatencyRegression:inference_224": {
+          "test": "TestLatencyRegression",
+          "metric": "inference_224",
+          "mean_ms": 0.966,
+          "std_ms": 0.083,
+          "min_ms": 0.872,
+          "max_ms": 1.163,
+          "p95_ms": 1.144,
+          "p99_ms": 1.159
+        },
+        "TestLatencyRegression:jpeg_encode_hd_q80": {
+          "test": "TestLatencyRegression",
+          "metric": "jpeg_encode_hd_q80",
+          "mean_ms": 8.77,
+          "std_ms": 0.185,
+          "min_ms": 8.491,
+          "max_ms": 9.115,
+          "p95_ms": 9.085,
+          "p99_ms": 9.109
+        }
+      }
+    }
+  ]
+}
