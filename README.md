@@ -2,7 +2,7 @@
 
 > AI-powered Rock Paper Scissors game using Gigabit PoE Vision System and Edge Compute
 
-![playing the game](images/rps-game-example.png)
+![playing the game](https://www.brainboxes.com/wp-content/uploads/2025/06/scissors-gesture.gif)
 
 Play rock/paper/scissors against a computer opponent that uses AI to recognize your hand gestures in real-time. Designed for exhibitions and demos showcasing:
 
@@ -174,5 +174,6 @@ make env-show     # Show current configuration
 MIT License - see [LICENSE](LICENSE) for details.
 
 More Info: https://www.brainboxes.com/white-papers/ai-vision-systems-demo
+
 
 © 2025 Brainboxes Limited
